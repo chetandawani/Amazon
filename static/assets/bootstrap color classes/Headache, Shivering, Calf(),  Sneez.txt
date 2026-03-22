@@ -1,0 +1,25 @@
+text-body - Inherits the body's color
+
+text-muted - Applies a muted color
+
+text-primary - Applies the primary color
+
+text-secondary - Applies the secondary color
+
+text-success - Applies the success color
+
+text-info - Applies the info color
+
+text-warning - Applies the warning color
+
+text-danger - Applies the danger color
+
+text-light - Applies the light color
+
+text-dark - Applies the dark color
+
+text-white - Applies the white color
+
+text-black-50 - Applies black with 50% opacity
+
+text-white-50 - Applies white with 50% opacity

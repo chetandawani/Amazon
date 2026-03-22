@@ -1,0 +1,48 @@
+Generate a code using the given HTML code ID's and Classes value below the requirement in which Whenever the user clicks the 'Add to cart' button the add to card display should be set to none and converted into 2 buttons i.e. + and - buttons so whenever the user clicks the + button it will be increment by 1 and update the cart button in the navbar in which they show the product name, price, and qty automatically in the popover so on and vice versa with the - button and just Append 2 button in the popover first is clearCart button so whenever user click clearCart button it will clear all the added and removed item from the cart in the popover with its details and the second button is checkout button whenever user click this button the page will redirected to the check-out page. Just remember one thing integrate the Old HTML code with your new HTML code 
+
+
+
+<div class="container">
+
+  <div class="row">
+
+    {% for i in product %}
+
+      <div class="col-md-3 mt-3">
+
+        <a href="/media/{{ i.image }}">
+
+          <img src="/media/{{ i.image }}" class="card-img-top" alt="Not found" height="400px" width="280px">
+
+        </a>
+
+        <div class="card-body">
+
+          <h5 class="card-title mt-4" id="namepr{{ i.id }}">{{ i.product_name }}</h5>
+
+          <p class="card-text">{{ i.desc | slice:"0:100"}}....</p>
+
+          <h6 class="card-title">Price: <span id="pricepr{{ i.id }}">{{ i.price }}</span></h6>
+
+          <span id="divpr{{ i.id }}" class="divpr">
+
+            <button id="pr{{ i.id }}" class="btn btn-danger cart btn-sm mt-0">AddToCart</button>
+
+          </span>
+
+          <span id="divpr{{ i.id }}" class="divpr">
+
+            <a href="/media/{{ i.image }}"><button class="btn btn-success btn-sm card">View</button></a>
+
+          </span>
+
+        </div>
+
+      </div>
+
+    {% endfor %}
+
+  </div>
+
+</div>
+

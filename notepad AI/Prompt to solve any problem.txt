@@ -1,0 +1,44 @@
+Prompt to solve any problem 
+
+0) I hope you know my project, then also I'm briefing you with this i'm developing an website in which developing an show products  module of a home page which can be AddToCart Using Django Framework so I'm fetching the product detail through API from internet so I will address my problem in next prompt.
+
+Actually I don't want to fetch few product which have an empty images in it with their content so i only want to fetch and remove those with the help of their ID's so is it possible ?
+
+So I'm giving you the JS code regarding it just do some changes in it that don't fetch those product as a object whose images are empty with the help of thier id's // JS CODE document.addEventListener('DOMContentLoaded',function () {
+
+Actually, i also added the list of the product and fetched the product and its details from the internet but problem arises when user clicks AddToCart button
+it should be added in the same Popover in which previous products are used to be added so i am giving you the JS code please modify the code in which it should also add the API products when user clicks the Add 
+
+1) I'm giving you the JS code in the next prompt that you need to understand then I will address my problem in front of you regarding the code, you have to solve it by modifying some code blocks in the given program
+
+2) //Just Understand the given below JS code and in the next prompt I will address my problem
+
+const addToCartButtons =
+
+3) Im giving you the picture can you analyse its Alignment 
+
+4)Please tell me all the possible solution of this error
+
+5) Actually Im Developing an Ecommerce website through Django Can you help me to understand its code if i will give you the code of it ?
+
+6)  Just Understand the given below code i will ask specific question regarding these codes in details in the next prompt.
+
+	6.5) Explain me each and every line of the Local storage and cart initialization Part.
+
+	6.5.1.1) Now tell me what will be the answer of console.log(name)
+
+7)  I'm giving you the code Breakdown it into small blocks of code Explain me each and every token of the code 
+
+9)  Can you help me out in my Problem When i logout the 'logout button' is still visible in the navbar after logout and The sign-In which have the option of Login and Sign-up Dropdown is also visible in the navbar after login  despite of coded in the base.html. Actually I want to put the logic whenever I login the Logout button only should be visible in the navbar and when i logout the SignIn dropdown only be visible ?
+
+10)  I'm giving you the picture just analyze its Alignment and tell me what do you see in it and in the next prompt I'm giving you the 2nd picture also tell me the difference between the size of 2 box and alignment of the button in the box.
+
+10.01)   I want the UI design to maintain a consistent and organized look for the alignment of a button even after the user interacts. The expansion and contraction of the boxes are well-managed, and the alignment of elements remains clear, so make the necessary changes in the below JS code or change the whole code to achieve the crucial alignment of a button.
+
+
+You can even do some modifications to your previously provided Javascript code to improve it as I'm providing you its basic HTML structure and CSS design of it 
+
+Improvement:  
+
+This is the result of your provided Javascript code in which the button height is so much bigger is a high school button and the graduate div's button is below it is I required, No I required whenever the user clicks the button should be within their respective div boxes having a label read less
+

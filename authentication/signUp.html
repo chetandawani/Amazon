@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% load static %}
+{% block contact %}
+{% block title %} Sign-Up{% endblock title %}
+{% for msge in messages%}
+      <div class="alert alert-{{msge.tags}} alert-dismissible fade show" role="alert" id="mage">
+         <strong>{{msge}}</strong>
+         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    {% endfor %}
+<form method="POST" action="{% url 'signup' %}">
+    {% csrf_token %}
+    <br>
+    <!-- <div class="card"></div> -->
+    <div class="formji bg-dark p-1"> <!-- style="margin:-2rem 90rem 1rem 32rem;"-->
+      <div class="farm p-2">
+        <div class="colorji">
+          <label for="email"> Email: </label>
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-group" name="email" id="email" required>
+        </div>
+        <br>
+        <div class="colorji">
+          <label for="pswd1"> Password: </label>
+        </div>
+        <div class="form-group">
+          <input type="password" class="form-group" name="pswd1" id="pswd1" required>
+        </div>
+        <br>
+        <div class="colorji">
+          <label for="pswd2"> Confirm Password: </label>
+        </div>
+      </div>
+      <div class="form-group">
+        <input type="password" class="form-group" name="pswd2" id="pswd2" required>
+      </div>
+      <br>
+      <button type="submit" class="btn bg-success">SignIn</button>
+      <br><br>
+      <div class="colorji">
+        Already User ? <br> <a href="{% url 'li' %}" id="logu">Login</a>
+      </div>
+    </div>
+</div>
+</form>
+{% endblock %}
+<!-- {% comment %} {% extends "base.html" %}
+**********************************************************************************************************
+{% extends "base.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block titl %} Sign-U {% endblock titl %}
+</head>
+<body>
+    {%block body %} 
+<h2 style="color:blue; text-align:center;"> Old Sign-U page </h2>
+{% endblock body %} 
+</body>
+</html> {% endcomment %} --> 

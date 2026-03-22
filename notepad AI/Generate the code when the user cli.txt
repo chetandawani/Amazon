@@ -1,0 +1,30 @@
+Generate the code when the user click in the card it will show 2 button of plus and minus as it will also increment by 1 whenever user click and vice-versa and whenever there is a change it will be reflecting in the cart button in the navbar like a Professional E commerce website using HTML, CSS and JS
+
+<div class="container">
+  <div class="row">
+    {% for i in product %}
+      <div class="col-md-3 mt-3">
+        <a href="/media/{{ i.image }}">
+          <img src="/media/{{ i.image }}" class="card-img-top" alt="Not found" height="400px" width="280px">
+        </a>
+        <div class="card-body">
+          <h5 class="card-title mt-4" id="namepr{{ i.id }}">{{ i.product_name }}</h5>
+          <p class="card-text">{{ i.desc | slice:"0:100"}}....</p>
+          <h6 class="card-title">Price: <span id="pricepr{{ i.id }}">{{ i.price }}</span></h6>
+          <span id="divpr{{ i.id }}" class="divpr">
+            <div class="quantity-wrapper">
+              <button class="btn btn-danger btn-sm minus-btn" data-product-id="{{ i.id }}">-</button>
+              <input type="number" class="product-quantity" id="quantitypr{{ i.id }}" value="0" data-product-id="{{ i.id }}">
+              <button class="btn btn-success btn-sm plus-btn" data-product-id="{{ i.id }}">+</button>
+            </div>
+          </span>
+          <span id="divpr{{ i.id }}" class="divpr">
+            <a href="/media/{{ i.image }}"><button class="btn btn-success btn-sm card">View</button></a>
+          </span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+Im giving you the code of CheckSum in the next prompt if there is any error due to length error of AES is arising just analysis it and correct it out 

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> {% block title %} About {% endblock title %} </title>
+</head>
+<body>
+    {%block body %} 
+<h1 style="color:blue; text-align:center;  margin-top: 2rem;  "> This is About page </h2>
+<Section id="blackji">
+<div id="aboutAmazon">
+    <p id="aboutAmazon"> Amazon is guided by four principles: customer obsession rather than competitor focus, passion for invention, commitment to operational excellence, 
+and long-term thinking. Amazon strives to be Earth’s most customer-centric company, Earth’s best employer, and Earth’s safest place to work. 
+Customer reviews, 1-Click shopping, personalized recommendations, Prime, Fulfillment by Amazon, AWS, Kindle Direct Publishing, Kindle, Career Choice, Fire tablets, Fire TV, 
+Amazon Echo, Alexa, Just Walk Out technology, Amazon Studios, and The Climate Pledge are some of the things pioneered by 
+Amazon.</p>
+    <div  id="boxes" class="row">
+        <div class="small_box">
+            <h4>Leadership Principles</h4>
+            <p>Our Leadership Principles are more than inspirational wall hangings. The 16 principles guide our discussions and decisions every day.</p>
+        </div>
+        <div class="small_box">
+            <h4>Awards and Recognition</h4>
+            <p>We are honoured to be recognised for the work we do on behalf of our customers, employees, and communities every day.</p>
+        </div>
+        <div class="small_box">
+            <h4>Facts About Amazon</h4>
+            <p id="thirdp">Facts about Amazon, its employees, communities, and customers.</p>
+        </div>
+    </div>
+</Section>
+<div class="images">
+    <img src="../static/assets/img/about_page.png" id="boke" alt="Amazon">
+    <img src="../static/assets/img/about_page_last_page.png" alt="Amazon"  class="classes">
+</div>
+{% endblock body %} 
+</body>
+</html>

@@ -1,0 +1,130 @@
+/* ************************************************Navbar ********************************************************** */
+nav .navbar .nav-item{display: flex;  align-self: center;  justify-content: space-evenly; position: relative;  top: -2.0rem;
+  left: 8rem;  font-size: large;  padding-left: .2rem;}
+  
+
+.nav-item{margin-right: 20px; position: relative;  left: 6rem;  bottom: -500px;}
+
+/*  Search Bar */
+.sc{ position: relative; top: -2rem;  left: 8rem;   width: 22rem;   height: 2.4rem;   padding-left: 1rem;}  
+#s{ position: relative; top: -2rem; left: 10rem; background-color: orange;  font-size: small;}
+/* Logo */
+#logo{padding-left: 0.5rem;     font-size: .5rem;  margin-right: 11rem;  position: relative;  right: 10rem; top: 2rem;}
+
+#hero h2{  width: 100%;   position:absolute; left: 2rem;   top: -2rem;}
+#ec{color: orange; }
+div #welcome{position: relative;    top: 2rem;  left: 20rem;}
+.container .section-title{margin-top: 1000px !important;}
+
+.Shead{ text-align: center;   position: relative;     left: -20px;  margin: 2rem 54rem 0 54rem;}
+/* Logout button */
+#logurama{position: relative;       left: 7.5rem;   top: -1.7rem;}
+/* ********************************************************Home Page**************************************************** */
+.card-body#cardji{margin-left: 2rem;}
+/* Cart button */
+nav .navbar  #cardji button{position: relative;    right: 1rem;}
+
+.formji {    margin-left: 40rem;  width: 27%;  text-align: center; height: 20%;}
+.formji input{    width: 84%;
+  margin-right: 19%;}
+.colorji  label{font-size: x-large;}
+
+.portfolio .Shead li:hover,
+.portfolio .Shead li.filter-active {  color: #ffffff;   background-color:#e43c5c;  }
+
+.portfolio .Shead li:first-child {  margin-left: 0; }
+
+.portfolio .Shead li:last-child { margin-right: 0; }
+
+div .colorji{ color: #ffffff; position: relative;   top: -.5rem;  text-align: left; font-size: large;}       
+
+div .farm{margin-top: 1.4rem;}
+
+.formji .btn{ z-index: 9;  color: #ffffff;}   #header{height: 8rem;}
+
+
+.card h2{margin-top: 10rem;}
+
+#mage{z-index: 4;  position: relative;  left: -42rem;       top: -7rem;         width: 28%; }
+
+.divpr a{position: relative;   left: 100px; top: -32px;}
+
+.shop_now{position: relative;   left: 15rem;  bottom: -5rem;}
+
+/* ********************************************************About Us**************************************************** */
+Section  #aboutAmazon{background-color: black; color: #ffffff;   font-size: large;}
+#aboutAmazon{margin-left: 4rem;   margin-right: 4rem;}
+/* Div Boxes */
+Section div .small_box{ height: 280px;    width: 400px;     background-color: gray;   border: 25px solid black;
+  display: flex;     flex-direction: row;   justify-content: space-between;  margin-left: 15rem;} 
+
+div .small_box p{position: relative;   top: 10rem; right: 0rem; font-size: small;  height: 110px;} 
+div .small_box h4{position: relative;   left: 10rem; font-size: large; color: orange;  height: 70px;  width: 10px;} 
+#thirdp{position: relative;   top: 11rem;}
+
+#boke{position: relative;  left: 250px;   top: -3rem;  height: 600px;  }
+
+div .classes{width: 80%;    position: relative;     left: 160px;   }
+
+
+.quantity-wrapper {
+    display: flex;
+    align-items: center;
+  }
+  
+  .product-quantity {
+    width: 30px;
+    border: 1px solid #ccc;
+    text-align: center;
+    margin: 0 5px;
+  }
+  
+  .minus-btn,
+  .plus-btn {
+    padding: 5px;
+  }
+  .btn {
+    margin-right: 5px;
+  }
+  
+  .quantity-controls {
+    display: none;
+  }
+  
+  .quantity-controls button {
+    background-color: #ff0000;
+    border: 1px solid #ccc;
+    padding: 5px;
+  }
+  /* Own Card Popover */
+  .cart-popover {
+position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgb(136, 250, 246);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    display: none;
+    width: 280px;
+    font-size: 16px;
+    
+  }
+.divpr .bttms{padding: 1rem;   margin: 1rem;    font-size: larger;}
+
+.container{display: flex;   flex-direction: row;}
+
+/* ******************************************* Styling of an Checkout Page ********************************************** */
+.section-title  h2{ font-size: large;  position: relative;   left: -323px;    width: 95rem;   height: 7rem;}
+  #step01{position: relative;  left: 150px;  width: 40%; }
+    /* .list-group-item  div{padding: 20px;    font-size: large;   position:relative;   } */
+    .list-group-item  b{position:absolute;   right:100px; }
+
+  #step02{position: relative;  left: 450px;  width: 60%; }
+    .col-md-6  input{padding: 14px;   font-size: large; }
+    .col-md-6  label{font-weight: bolder;  font-size: x-large;   position: relative;        top: 10px;}
+
+/* ********************************************************Contact Us**************************************************** */
+  .sameji{margin-left: 16rem;   width: 190%;    padding: 1.5%;    }
+  .sameji  input {border:  2px   black  solid;}
+  .sameji  textarea {border:  2px   black  solid;}
+  .sameji  label {font-size: larger;}

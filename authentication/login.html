@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load static %}
+{% block contact %}
+{% block title %} Log-In {% endblock title %}
+{% for msge in messages%}
+      <div class="alert alert-{{msge.tags}} alert-dismissible fade show" role="alert" id="mage">
+         <strong>{{msge}}</strong>
+         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    {% endfor %}
+<form method="POST" action="{% url 'li' %}">
+    {% csrf_token %}
+    <br>
+    <div class="formji bg-dark p-1"> <!-- style="margin:-2rem 90rem 1rem 32rem;"-->
+      <div class="farm p-2">
+        <div class="colorji">
+          <label for="email"> Email: </label>
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-group" name="email" id="email" required>
+        </div>
+        <br>
+        <div class="colorji">
+          <label for="pswd1"> Password: </label>
+        </div>
+        <div class="form-group">
+          <input type="password" class="form-group" name="pswd1" id="pswd1" required>
+        </div>
+        <br>
+      </div>
+      <br>
+      <div class="last">
+      <button type="submit" class="btn bg-success">Log-In</button>
+      <br><br>
+        New User ? <br> <a href="{% url 'signup' %}" id="logu">SignIn</a>
+      </div>
+    </div>
+</div>
+</form>
+{% endblock %}

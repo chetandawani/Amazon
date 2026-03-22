@@ -1,0 +1,35 @@
+
+        email_subject = 'Activate Your Account'
+        message = render_to_string('activate.html', {
+            'user': user,
+            'domain': '127.0.0.1:8000',
+            'uid': urlsafe_base64_encode(force_bytes(user.pk)),
+            'token': PasswordResetTokenGenerator().make_token(user),
+        })
+        email_message = EmailMessage(email_subject, message, settings.EMAIL_HOST_USER, [user.email])
+        try:
+            email_message.send()
+        except smtplib.SMTPServerDisconnected:
+            messages.error(request, "SMTP server connection was lost. Please try again later.")
+            return render(request, "signUp.html")
+
+        messages.success(request, "Activate your account by clicking the link in your Gmail")
+        return render(request, 'login.html')
+
+    return render(request, "signUp.html")
+
+class ActivateAccountView(View):
+    def get(self, request, uidb64, token):
+        try:
+            uid = force_str(urlsafe_base64_decode(uidb64))
+            user = User.objects.get(pk=uid)
+        except (TypeError, ValueError, OverflowError, User.DoesNotExist):
+            user = None
+
+        if user is not None and PasswordResetTokenGenerator().check_token(user, token):
+            user.is_active = True
+            user.save()
+            messages.info(request, "Your Account has been Activated Successfully")
+            return redirect('li')  # Redirect to login page
+
+        return render(request, 'activatefail.html')

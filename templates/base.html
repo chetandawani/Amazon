@@ -1,0 +1,224 @@
+{% load static %}{% comment %} {{user.username}} {% endcomment %}
+          
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>{% block title %} {% endblock title %}</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <link href="{% static '/assets/css/my.css' %}" rel="stylesheet">
+  <link href="{% static '/assets/css/main.css' %}" rel="stylesheet">
+  <script src="{% static '/assets/js/main.js' %}"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.googleapis.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static '/assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static '/assets/vendor/bootstrap-icons/bootstrap-icons.css' %}" rel="stylesheet">
+  <link href="{% static '/assets/vendor/aos/aos.css' %}" rel="stylesheet">
+  <link href="{% static '/assets/vendor/glightbox/css/glightbox.min.css' %}" rel="stylesheet">
+  <link href="{% static '/assets/vendor/swiper/swiper-bundle.min.css' %}" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="{% static '/assets/css/main.css' %}" rel="stylesheet">
+  <link href="{% static '/assets/css/my.css' %}" rel="stylesheet">
+
+  <!--* Template URL: https://bootstrapmade.com/tempo-free-onepage-bootstrap-theme/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  ======================================================== -->
+
+    <!-- jQuery CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+</head>
+
+<body class="index-page">
+  <header id="header" class="header d-flex align-items-center fixed-top text-black-50 bg-light h-5">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+      <nav class="navbar navbar-expand-lg">
+        <div class="navbar">
+          <div class="container-fluid">
+            <a href="/"><img src="https://palmettodigitalmarketinggroup.com/wp-content/uploads/2024/05/amazon-logo.png"
+                height="68px" width="186px" alt="logo" id="logo"> </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-white">
+                <li class="nav-item">
+                  <a class="nav-link {% if request.path == '/' %}active{% endif %}" aria-current="page" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link {% if request.path == '/admin' %}active{% endif %}" href="/admin">Admin</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link {% if request.path == '/about' %}active{% endif %}" href="/about">About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link {% if request.path == '/Check-Out' %}active{% endif %}" href="{% url "ctscan" %}">Check-Out</a>
+                </li>
+                <li class="nav-item" id="cardji">
+                  <button type="button" class="nav-link scrollto bg-info p-1 m-1 text-white" id="popcart" data-container="body" data-toggle="popover" data-placement="bottom" data-html="true" ><i class="fa-solid fa-cart-shopping"></i>  Cart (<span id="cart">0</span>)
+                  </button>
+                </li>
+
+                  <ul class="navbar-nav ms-auto">
+                    {% if request.user.is_authenticated %}
+                      <li><a class="dropdown-item text-dark bg-danger p-1" id="logurama" href="{% url 'lt' %}" id="log_outji">Log-Out</a></li>
+                    {% else %}
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Sign In</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                          <li><a class="dropdown-item" href="/auth/signUp">Sign Up</a></li>
+                          <li><a class="dropdown-item" href="/auth/logIn">Log-In</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                        </ul>
+                      </li>
+                    {% endif %}
+                  </ul>
+                
+                
+                
+                <li class="nav-item contact">
+                  <a class="nav-link {% if request.path == '/contact' %}active{% endif %}" href="/contact">Contact</a>
+                </li>
+              </ul>
+              <form class="d-flex" method="GET">
+                <div id="sbar"> <input type="search" class="sc" placeholder=" Search bar" name="filtering"> <button id="s">
+                    Search</button> </div>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="{% static 'assets/img/hero-bg.jpg' %}" alt="" data-aos="fade-in"
+        style="position: absolute;   z-index: 1;">
+<div class="container text-center" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center align-self-center">
+          <div class="col-lg-12">
+            <h2 id="welcome"> Welcome to the E-Commerce <span id="ec"> Amazon.in </span></h2>
+            {% for msge in messages%}
+            <div class="alert alert-{{msge.tags}} alert-dismissible fade show" role="alert" id="mage">
+               <strong id="strong_message">{{msge}}</strong>
+               <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
+          {% endfor %}
+            {% block contact %}{% endblock contact %}
+             <a href="{% url "signup" %}" class="btn-get-started shop_now">Sign-In</a>
+          </div>
+          </div>
+        </div>
+    </section><!-- /Hero Section -->
+    <!-- /Starting of a Main Section -->
+    <main class="main">
+      {% block body %}
+
+      {% endblock body %}
+
+      <!-- ****************************************************Portfolio Section ********************************************************-->  
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-5 col-md-12 footer-about">
+            <a href="/" class="logo d-flex align-items-center">
+              <span class="sitename">Amazon.in</span>
+            </a>
+            <p>Cras fermentum odio eu feugiat lide par naso tierra. Justo eget nada terra videa magna derita valies
+              darta donna mare fermentum iaculis eu non diam phasellus.</p>
+            <div class="social-links d-flex mt-4">
+              <a href="https://x.com/i/flow/single_sign_on"><i class="bi bi-twitter-x"></i></a>
+              <a href="https://www.facebook.com/AmazonIN/"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/amazondotin/?hl=en"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.linkedin.com/company/amazon/posts/?feedView=all"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/about">About us</a></li>
+              <li><a href="/https://sell.amazon.in/sell-online/become-a-seller?ld=inrgooginkenshoo_502X1333165_e_c_686499566848_asret_&ld=inrgooginkenshoo_502X1334268_b_c_711092200731_asret_&gad_source=1&gclid=CjwKCAiAnKi8BhB0EiwA58DA4SdUkHtoEOMz2cfk7co8NZQj6FjVYWrv4t7jVzOiQWYkU3jCUGsy1RoCepcQAvD_BwE">Services</a></li>
+              <li><a href="/https://www.amazon.in/gp/help/customer/display.html?nodeId=202140280">Terms of service</a></li>
+              <li><a href="/https://www.amazon.in/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Privacy policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-6 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="https://www.amazon.in/amazonpay/home?ref_=nav_em_apay_nav_desktop_0_1_1_25">Amazon pay</a></li>
+              <li><a href="https://www.amazon.in/gp/browse.html?node=5807230031&ref_=nav_em_sbc_gc_popular_0_2_19_3">Gift Wrapping <br>  <br>  Mobile Recharge</a></li>
+              <li><a href="https://www.amazon.in/b?node=10882806031&ref_=nav_em__shopall_Primevideo_0_2_3_2">Amazon Prime</a></li>
+              <li><a href="https://www.amazon.in/kindle-dbs/storefront?storeType=browse&node=1634753031&ref_=nav_em_sbc_kdl_ebkall_0_2_4_10">Kindle E-book</a></li>
+              <li><a href="https://www.amazon.in/music/prime?ref_=nav_em_dmm_in_nav_pc_apm_mlp_0_2_7_2">Amazon Music</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+            <h4>Contact Us</h4>
+            <p>A108 Adam Street</p>
+            <p>New York, NY 535022</p>
+            <p>United States</p>
+            <p class="mt-4"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+            <p><strong>Email:</strong> <span>grievance-officer@amazonpay.in</span></p>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container copyright text-center mt-4">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename"></strong> <span>All Rights Reserved </span> &nbsp;&nbsp; Designed by <a id="credits"
+           href="https://www.linkedin.com/feed/">Chetan Dawani</a> </p>
+          <!-- All the links in the footer should remain intact. --><!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ --><!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+
+      </div>
+
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+        class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="{% static '/assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static '/assets/vendor/php-email-form/validate.js' %}"></script>
+    <script src="{% static '/assets/vendor/aos/aos.js' %}"></script>
+    <script src="{% static '/assets/vendor/glightbox/js/glightbox.min.js' %}"></script>
+    <script src="{% static '/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js' %}"></script>
+    <script src="{% static '/assets/vendor/isotope-layout/isotope.pkgd.min.js' %}"></script>
+    <script src="{% static '/assets/vendor/swiper/swiper-bundle.min.js' %}"></script>
+
+    <!-- Main JS File -->
+    <script src="{% static '/assets/js/main.js' %}"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+
+# def signup(request):
+#     if request.method == "POST":
+#         Email = request.POST['email']
+#         pswd = request.POST['pswd1']
+#         cp = request.POST['pswd2']
+        
+#         if pswd != cp:
+#             messages.warning(request, "Your Password & Confirm_Password isn't Matching")
+#             return render(request, "signUp.html")
+        
+#         try:
+#             if User.objects.get(username=Email):
+#                 messages.info(request, "UserName is Already Exist & Taken! Please Use another Unregister Email")
+#                 return render(request, "signUp.html")
+#         except User.DoesNotExist:
+#             pass
+        
+#         user = User.objects.create_user(Email, Email, pswd)
+#         user.is_active = False
+#         user.save()
+
+#         email_subject = 'Activate Your Account'
+#         message = render_to_string('auth/activate.html', {
+#             'user': user,
+#             'domain': 'http://127.0.0.1:8000/',
+#             'uid': urlsafe_base64_encode(force_bytes(user.pk)),
+#             'token': generate_token.make_token(user),
+#         })
+
+#         email_message = EmailMessage(email_subject, message, settings.EMAIL_HOST_USER, [Email])
+#         email_message.send()
+
+#         messages.success(request, "Activate your account by clicking the link in your Gmail")
+#         return redirect('auth:login')  # Make sure to replace 'auth:login' with the correct URL name
+    
+#     return render(request, "signUp.html")
+
+server = smtplib.SMTP_SSL('smtp.example.com', 465)
+server.login('your_email@example.com', 'your_password')
+server.sendmail('from@example.com', 'to@example.com', 'message')
+server.quit()
